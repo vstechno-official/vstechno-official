@@ -14,7 +14,7 @@
 
 class 11 student building software, AI systems, and concepts that benefit science and tech.
 
-i started coding in 2020 (before gpt existed), so i don't blindly trust model outputs or ship vibe-coded wrappers. my loop is simple: **research → think → understand → implement** — and trying to understand purpose behind every file.......
+i started coding in 2020 (before CHATGPT and CLAUDE and BARD/GEMINI AND CURSOR existed), so i don't blindly trust model outputs or ship vibe-coded wrappers. my loop is simple: **research → think → understand → implement** — and trying to understand purpose behind every file.......
 I hate vibecoding, because its actually flawful and not efficient and it is straightup misleading for non-tech guys
 
 i quote->*"a technically flawless system that ignores the people inside it is still a failure."*
